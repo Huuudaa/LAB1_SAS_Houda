@@ -15,6 +15,7 @@ et un second `Button` pour incrémenter le score.
 - Incrémentation du score à chaque clic
 
 ---
+<img width="309" height="697" alt="image" src="https://github.com/user-attachments/assets/c5e3f721-1249-4905-bd3f-2383013d1c45" />
 
 
 ## Fichiers principaux
